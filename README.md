@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/3f9ebe78-f834-418b-a4d8-26e1fd9d3fa0" alt="LinkedIn Banner" width="100%" />
+  <img width="100%" alt="Dawood-LinkedIn-banner" src="https://github.com/user-attachments/assets/5c65290f-8829-4c7a-8b1d-8af2698c6150" />
 </p>
 
 <h1 align="center">
